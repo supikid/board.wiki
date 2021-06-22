@@ -14,7 +14,7 @@ Welcome to the board wiki!
 1. まずは"/"でアクセスするトップページを作成する(controllerとhtml)。
 2. SecurityConfigクラスを作成し、「webjars,css,js,h2-console」のセキュリティ対象外を設定する(cssやjsと同じ階層にimageを作っておくのがオススメ)。
 3. SecurityConfigにて、"/"の「ログイン不要」設定を行う。
-4. アンプルアプリのapplication.propertiesの中身をまるごとコピーして貼り付ける。(mybatis設定やlogging設定は、パッケージ名が入るので、新規アプリのパッケージに修正しておく)
+4. サンプルアプリのapplication.propertiesの中身をまるごとコピーして貼り付ける。(mybatis設定やlogging設定は、パッケージ名が入るので、新規アプリのパッケージに修正しておく)
 5. application.propertiesの「spring.datasource.schema」「spring.datasource.data」で使用する「schema.sql」「data.sql」を作成する。(整理のために、databaseフォルダに入れるのをオススメする)
 6. 「schema.sql」「data.sql」は空だとエラーとなるので、簡易的なテーブルCREATE文と初期データのINSERT文を記述する。(questionsテーブルなどが適しているでしょう)
 7. アプリケーションを実行し、"/"にアクセスし、表示されることを確認する。
